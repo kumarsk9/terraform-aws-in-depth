@@ -11,7 +11,7 @@ data "aws_subnets" "default" {
 }
 
 module "test_instance" {
-  source = "../"
+  source = "../modules/ec2_instance"
   subnet_id = data.aws_subnets.default.ids[0]
 }
 
